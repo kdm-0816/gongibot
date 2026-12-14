@@ -10,7 +10,8 @@ from urllib.parse import unquote, urlsplit
 
 from bs4 import BeautifulSoup
 
-from deadline_schedule import WEEKDAYS, MESSAGE_LIMIT, ScheduleError, article_url, clean, safe_url, telegram_length
+from deadline_schedule import (WEEKDAYS, MESSAGE_LIMIT, ScheduleError, article_url, clean, new_page, safe_url,
+                               telegram_length)
 
 TITLE_PATTERN = re.compile(r"(\d{4})년\s*(\d{1,2})월.*채용\s*달력")
 # Row labels are images; their file names are the only machine-readable label.
@@ -210,7 +211,7 @@ def fetch_post_details(urls: list[str], timeout_ms: int = 20000) -> dict:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
-            page = browser.new_page(locale="ko-KR", timezone_id="Asia/Seoul")
+            page = new_page(browser)
             for url, target in targets.items():
                 try:
                     page.goto(target, wait_until="domcontentloaded", timeout=timeout_ms)
@@ -288,7 +289,7 @@ def fetch_calendar_html(article_id: str, timeout_ms: int = 45000) -> str:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
-            page = browser.new_page(locale="ko-KR", timezone_id="Asia/Seoul")
+            page = new_page(browser)
             page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
             end = time.monotonic() + timeout_ms / 1000
             while time.monotonic() < end:

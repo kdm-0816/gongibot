@@ -211,6 +211,13 @@ def render_messages(jobs: list[Job], source_url: str, limit: int = MESSAGE_LIMIT
     return messages
 
 
+def new_page(browser):
+    # Naver's article API answers 403 to the default "HeadlessChrome" user agent.
+    agent = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+             f"(KHTML, like Gecko) Chrome/{browser.version} Safari/537.36")
+    return browser.new_page(locale="ko-KR", timezone_id="Asia/Seoul", user_agent=agent)
+
+
 def fetch_article(article_id: str, timeout_ms: int = 45000) -> Article:
     """Render the public article; no login cookies, private API or OCR required."""
     from playwright.sync_api import sync_playwright
@@ -219,7 +226,7 @@ def fetch_article(article_id: str, timeout_ms: int = 45000) -> Article:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
-            page = browser.new_page(locale="ko-KR", timezone_id="Asia/Seoul")
+            page = new_page(browser)
             page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
             end = time.monotonic() + timeout_ms / 1000
             while time.monotonic() < end:

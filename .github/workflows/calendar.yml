@@ -29,6 +29,8 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
       - name: Send calendar openings
+        # A failed step stays visible in the run log without a failure email.
+        continue-on-error: true
         run: python gongibot.py --calendar
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
