@@ -364,6 +364,22 @@
     "2026-12-18|한국산업안전보건공단|https://cafe.naver.com/dakchi/3232723": [
       "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a",
       "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5"
+    ],
+    "2026-12-22|주택도시보증공사|https://cafe.naver.com/dakchi/3234537": [
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5"
+    ],
+    "2026-12-24|서울물재생시설공단|https://cafe.naver.com/dakchi/3234183": [
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5"
+    ],
+    "2026-12-28|LH한국토지주택공사|https://cafe.naver.com/dakchi/3234794": [
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5"
+    ],
+    "2026-12-29|한국남동발전|https://cafe.naver.com/dakchi/3234532": [
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5"
     ]
   },
   "deadlines": {
@@ -730,6 +746,22 @@
     "2026-12-18|한국산업안전보건공단|https://cafe.naver.com/dakchi/3232723": {
       "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a": "2026-12-28",
       "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5": "2026-12-28"
+    },
+    "2026-12-22|주택도시보증공사|https://cafe.naver.com/dakchi/3234537": {
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a": "2026-12-31",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5": "2026-12-31"
+    },
+    "2026-12-24|서울물재생시설공단|https://cafe.naver.com/dakchi/3234183": {
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a": "2026-12-31",
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5": "2026-12-31"
+    },
+    "2026-12-28|LH한국토지주택공사|https://cafe.naver.com/dakchi/3234794": {
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a": null,
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5": null
+    },
+    "2026-12-29|한국남동발전|https://cafe.naver.com/dakchi/3234532": {
+      "be05949d96d281145670c640a68984e074e34c90958746419927200afbc2c58a": null,
+      "b009bdfaae1746abb086b3c4ccd23a7371a5dc629c75d480e9f08a4762d078d5": null
     }
   }
 }
